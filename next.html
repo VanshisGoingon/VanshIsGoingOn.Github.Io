@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vansh The Coder - Projects & Games</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f1f3f4;
+      color: #202124;
+      margin: 0;
+      padding: 15px;
+    }
+    .container {
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .header-box {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .header-box h1 {
+      color: #1a73e8;
+      font-size: 20px;
+      margin: 0 0 12px 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background-color: #1a73e8;
+      color: #ffffff;
+      text-decoration: none;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:active { background-color: #1557b0; }
+    .btn-green { background-color: #1e8e3e; }
+    .btn-red { background-color: #d93025; padding: 6px 10px; font-size: 12px; }
+    .card {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      color: #1a73e8;
+      font-size: 18px;
+      margin-top: 0;
+      border-bottom: 2px solid #e8f0fe;
+      padding-bottom: 8px;
+    }
+    /* #1 Component Inventory Styles */
+    .form-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .form-row input {
+      flex: 1;
+      min-width: 110px;
+      padding: 9px;
+      border: 1px solid #dadce0;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #dadce0;
+      padding: 8px;
+      text-align: left;
+    }
+    th { background-color: #e8f0fe; color: #1967d2; }
+
+    /* #2 Dino Game Styles */
+    #dinoCanvas {
+      width: 100%;
+      max-width: 100%;
+      height: 160px;
+      background: #ffffff;
+      border: 2px solid #dadce0;
+      border-radius: 10px;
+      display: block;
+      touch-action: manipulation;
+    }
+    .game-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* #3 2-Player Ludo Styles */
+    .ludo-track {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 5px;
+      margin: 12px 0;
+    }
+    .cell {
+      aspect-ratio: 1;
+      border: 1px solid #dadce0;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      background: #f8f9fa;
+      position: relative;
+    }
+    .cell.safe { background: #e6f4ea; border-color: #34a853; }
+    .cell.home { background: #fef7e0; border-color: #fbbc04; font-weight: bold; }
+    .tokens { display: flex; gap: 3px; margin-top: 2px; }
+    .t-you {
+      width: 13px; height: 13px; border-radius: 50%;
+      background: #1a73e8; border: 1.5px solid #fff;
+    }
+    .t-ai {
+      width: 13px; height: 13px; border-radius: 50%;
+      background: #ea4335; border: 1.5px solid #fff;
+    }
+    .ludo-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f8f9fa;
+      padding: 12px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    /* Description Footer */
+    .desc-box {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+    .desc-box p { margin: 4px 0; }
+
+    @media print {
+      body * { visibility: hidden; }
+      #inventory-section, #inventory-section * { visibility: visible; }
+      #inventory-section { position: absolute; left: 0; top: 0; width: 100%; box-shadow: none; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Header -->
+  <div class="header-box">
+    <h1>This is the second page of Vansh The Coder's Website</h1>
+    <a href="indexx.Html" class="btn">Back to Home</a>
+  </div>
+
+  <!-- #1 Electronic Component Inventory & PDF Maker -->
+  <div class="card" id="inventory-section">
+    <h2>#1 Electronic Component Inventory & PDF</h2>
+    <div class="form-row no-print">
+      <input type="text" id="compName" placeholder="Component (e.g. BC547, 10k Resistor)">
+      <input type="text" id="compSpec" placeholder="Value / Rating (e.g. 16V 10uF)">
+      <input type="number" id="compQty" placeholder="Qty" min="1">
+    </div>
+    <div class="form-row no-print">
+      <button class="btn" onclick="addComponent()">+ Add Item</button>
+      <button class="btn btn-green" onclick="window.print()">Save / Print PDF</button>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Component Name</th>
+          <th>Value / Details</th>
+          <th>Qty</th>
+          <th class="no-print">Action</th>
+        </tr>
+      </thead>
+      <tbody id="compTableBody"></tbody>
+    </table>
+  </div>
+
+  <!-- #2 Chrome Style Dinosaur Game -->
+  <div class="card">
+    <h2>#2 Chrome Dinosaur Game</h2>
+    <canvas id="dinoCanvas" width="600" height="160"></canvas>
+    <div class="game-info">
+      <span id="dinoStatus">Tap game box or Jump button to play!</span>
+      <span>Score: <span id="dinoScore">0</span></span>
+      <button class="btn" onclick="jumpDino()">Jump</button>
+    </div>
+  </div>
+
+  <!-- #3 2-Player Ludo (You vs AI) -->
+  <div class="card">
+    <h2>#3 Ludo Game (2 Players: You vs AI)</h2>
+    <div style="font-size:13px; margin-bottom:6px;">
+      <span style="color:#1a73e8; font-weight:bold;">● Blue: You</span> &nbsp;|&nbsp;
+      <span style="color:#ea4335; font-weight:bold;">● Red: AI Computer</span> &nbsp;|&nbsp;
+      <span>★ = Safe Zone</span>
+    </div>
+    <div class="ludo-track" id="ludoBoard"></div>
+    <div class="ludo-controls">
+      <div>
+        <div id="ludoTurn" style="font-weight:bold; color:#1a73e8;">Your Turn!</div>
+        <div id="ludoMsg" style="font-size:13px; color:#5f6368;">Roll the dice to start (Need 1-6).</div>
+      </div>
+      <div style="text-align:center;">
+        <div id="diceDisplay" style="font-size:24px; font-weight:bold; margin-bottom:4px;">🎲 -</div>
+        <button class="btn" id="rollBtn" onclick="playUserTurn()">Roll Dice</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Description Section -->
+  <div class="desc-box">
+    <p><strong>The Name:</strong> Vansh Mukeshbhai Barad</p>
+    <p><strong>Age:</strong> 13 Years</p>
+    <p><strong>Making the year of this website:</strong> 2026 - 27</p>
+    <p><strong>The Helper & Supporter:</strong> Jagdish Solanki</p>
+  </div>
+</div>
+
+<script>
+  // ================= #1 ELECTRONIC INVENTORY LOGIC =================
+  let components = JSON.parse(localStorage.getItem('vansh_electronics')) || [
+    { name: 'BC547 Transistor', spec: 'NPN General Purpose', qty: 2 },
+    { name: '1N4007 Diode', spec: '1A 1000V Rectifier', qty: 4 },
+    { name: 'Capacitor', spec: '25V 100uF Electrolytic', qty: 1 }
+  ];
+
+  function renderTable() {
+    const tbody = document.getElementById('compTableBody');
+    tbody.innerHTML = '';
+    components.forEach((item, index) => {
+      tbody.innerHTML += `
+        <tr>
+          <td>${index + 1}</td>
+          <td>${item.name}</td>
+          <td>${item.spec}</td>
+          <td>${item.qty}</td>
+          <td class="no-print"><button class="btn btn-red" onclick="deleteComponent(${index})">Delete</button></td>
+        </tr>
+      `;
+    });
+    localStorage.setItem('vansh_electronics', JSON.stringify(components));
+  }
+
+  function addComponent() {
+    const name = document.getElementById('compName').value.trim();
+    const spec = document.getElementById('compSpec').value.trim() || '-';
+    const qty = document.getElementById('compQty').value || 1;
+    if (!name) return alert('Please enter component name!');
+    components.push({ name, spec, qty });
+    document.getElementById('compName').value = '';
+    document.getElementById('compSpec').value = '';
+    document.getElementById('compQty').value = '';
+    renderTable();
+  }
+
+  function deleteComponent(index) {
+    components.splice(index, 1);
+    renderTable();
+  }
+  renderTable();
+
+  // ================= #2 CHROME DINO GAME LOGIC =================
+  const canvas = document.getElementById('dinoCanvas');
+  const ctx = canvas.getContext('2d');
+  let dino = { x: 45, y: 110, w: 28, h: 32, vy: 0, gravity: 0.75, jumpPower: -12, grounded: true };
+  let cactus = { x: 600, y: 114, w: 18, h: 28, speed: 5.5 };
+  let score = 0;
+  let gameOver = false;
+  let gameStarted = false;
+
+  function drawDinoPixel(x, y) {
+    ctx.fillStyle = '#535353';
+    // Head & Snout
+    ctx.fillRect(x + 12, y, 16, 11);
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(x + 15, y + 3, 3, 3); // Eye
+    ctx.fillStyle = '#535353';
+    // Neck & Body
+    ctx.fillRect(x + 8, y + 11, 12, 13);
+    // Tail
+    ctx.fillRect(x, y + 14, 8, 6);
+    ctx.fillRect(x - 3, y + 11, 4, 5);
+    // Arm
+    ctx.fillRect(x + 20, y + 14, 5, 3);
+    // Legs
+    let legOffset = (Math.floor(score / 4) % 2 === 0 && !gameOver) ? 3 : 0;
+    ctx.fillRect(x + 9, y + 24, 4, 8 - legOffset);
+    ctx.fillRect(x + 16, y + 24, 4, 5 + legOffset);
+  }
+
+  function drawCactusPixel(x, y) {
+    ctx.fillStyle = '#535353';
+    ctx.fillRect(x + 6, y, 6, 28);
+    ctx.fillRect(x, y + 8, 5, 4);
+    ctx.fillRect(x, y + 4, 3, 8);
+    ctx.fillRect(x + 13, y + 10, 5, 4);
+    ctx.fillRect(x + 15, y + 6, 3, 8);
+  }
+
+  function jumpDino() {
+    if (!gameStarted || gameOver) {
+      gameStarted = true;
+      gameOver = false;
+      score = 0;
+      cactus.x = 600;
+      cactus.speed = 5.5;
+      dino.y = 110;
+      dino.vy = 0;
+      document.getElementById('dinoStatus').innerText = 'Running...';
+      return;
+    }
+    if (dino.grounded) {
+      dino.vy = dino.jumpPower;
+      dino.grounded = false;
+    }
+  }
+
+  canvas.addEventListener('touchstart', function(e) { e.preventDefault(); jumpDino(); });
+  canvas.addEventListener('mousedown', jumpDino);
+
+  function updateDino() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    // Ground line
+    ctx.strokeStyle = '#535353';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(0, 142);
+    ctx.lineTo(canvas.width, 142);
+    ctx.stroke();
+
+    if (gameStarted && !gameOver) {
+      dino.vy += dino.gravity;
+      dino.y += dino.vy;
+      if (dino.y >= 110) {
+        dino.y = 110;
+        dino.vy = 0;
+        dino.grounded = true;
+      }
+      cactus.x -= cactus.speed;
+      if (cactus.x < -20) {
+        cactus.x = 600 + Math.random() * 120;
+        score++;
+        cactus.speed += 0.12;
+        document.getElementById('dinoScore').innerText = score;
+      }
+      // Collision check
+      if (dino.x + 22 > cactus.x + 2 && dino.x + 4 < cactus.x + cactus.w - 2 && dino.y + 28 > cactus.y + 2) {
+        gameOver = true;
+        document.getElementById('dinoStatus').innerText = 'GAME OVER! Tap to Restart';
+      }
+    }
+    drawDinoPixel(dino.x, dino.y);
+    drawCactusPixel(cactus.x, cactus.y);
+    requestAnimationFrame(updateDino);
+  }
+  updateDino();
+
+  // ================= #3 2-PLAYER LUDO (YOU VS AI) LOGIC =================
+  const totalSteps = 27; // 0 to 27 (27 = Home)
+  const safeCells = [0, 6, 13, 20];
+  let userPos = 0;
+  let aiPos = 0;
+  let isUserTurn = true;
+  let ludoEnded = false;
+
+  function renderLudo() {
+    const board = document.getElementById('ludoBoard');
+    board.innerHTML = '';
+    for (let i = 0; i <= totalSteps; i++) {
+      let cls = 'cell';
+      let label = i === 0 ? 'START' : (i === totalSteps ? 'HOME' : i);
+      if (safeCells.includes(i) && i !== 0) { cls += ' safe'; label = '★ ' + i; }
+      if (i === totalSteps) cls += ' home';
+
+      let tokensHtml = '<div class="tokens">';
+      if (userPos === i) tokensHtml += '<div class="t-you" title="You"></div>';
+      if (aiPos === i) tokensHtml += '<div class="t-ai" title="AI"></div>';
+      tokensHtml += '</div>';
+
+      board.innerHTML += `<div class="${cls}"><span>${label}</span>${tokensHtml}</div>`;
+    }
+  }
+
+  function playUserTurn() {
+    if (!isUserTurn || ludoEnded) return;
+    const dice = Math.floor(Math.random() * 6) + 1;
+    document.getElementById('diceDisplay').innerText = '🎲 ' + dice;
+
+    if (userPos + dice <= totalSteps) {
+      userPos += dice;
+      if (userPos === aiPos && !safeCells.includes(userPos) && userPos !== totalSteps) {
+        aiPos = 0;
+        document.getElementById('ludoMsg').innerText = `You rolled ${dice} & captured AI's token!`;
+      } else {
+        document.getElementById('ludoMsg').innerText = `You rolled ${dice} and moved to ${userPos}.`;
+      }
+    } else {
+      document.getElementById('ludoMsg').innerText = `You rolled ${dice} (Need exact number for Home).`;
+    }
+    renderLudo();
+
+    if (userPos === totalSteps) {
+      ludoEnded = true;
+      document.getElementById('ludoTurn').innerText = '🎉 You Won the Ludo Match!';
+      document.getElementById('rollBtn').innerText = 'Play Again';
+      document.getElementById('rollBtn').onclick = resetLudo;
+      return;
+    }
+
+    if (dice === 6) {
+      document.getElementById('ludoTurn').innerText = 'You rolled 6! Extra Turn!';
+    } else {
+      isUserTurn = false;
+      document.getElementById('rollBtn').disabled = true;
+      document.getElementById('ludoTurn').innerText = 'AI Computer Turn...';
+      document.getElementById('ludoTurn').style.color = '#ea4335';
+      setTimeout(playAiTurn, 900);
+    }
+  }
+
+  function playAiTurn() {
+    if (ludoEnded) return;
+    const dice = Math.floor(Math.random() * 6) + 1;
