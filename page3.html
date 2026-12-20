@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page 3 - Electronics Diagrams & Sunboard Guides</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f1f3f4;
+      color: #202124;
+      margin: 0;
+      padding: 15px;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .header-box {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .header-box h1 {
+      color: #1a73e8;
+      font-size: 20px;
+      margin: 0 0 12px 0;
+    }
+    .btn {
+      display: inline-block;
+      margin: 5px;
+      padding: 10px 18px;
+      background-color: #1a73e8;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .btn-gray { background-color: #5f6368; }
+    .project-card {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .project-header {
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+      background: #ffffff;
+    }
+    .project-header:hover { background: #f8f9fa; }
+    .project-title {
+      color: #1a73e8;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 0;
+    }
+    .badge {
+      background: #e8f0fe;
+      color: #1967d2;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      margin-left: 10px;
+    }
+    .content-area {
+      display: none;
+      padding: 18px 20px;
+      border-top: 1px solid #e8eaed;
+      background: #fafafa;
+    }
+    .diagram-box {
+      background: #ffffff;
+      border: 1.5px solid #dadce0;
+      border-radius: 12px;
+      padding: 10px;
+      margin-bottom: 15px;
+      text-align: center;
+      overflow-x: auto;
+    }
+    .diagram-caption {
+      font-size: 12px;
+      font-weight: bold;
+      color: #5f6368;
+      margin-top: 6px;
+    }
+    svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    h3 {
+      color: #202124;
+      font-size: 15px;
+      margin: 12px 0 6px 0;
+    }
+    ol, ul {
+      padding-left: 20px;
+      margin: 6px 0 12px 0;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #3c4043;
+    }
+    li { margin-bottom: 5px; }
+    .sunboard-note {
+      background: #e6f4ea;
+      border-left: 4px solid #1e8e3e;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #137333;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Header -->
+  <div class="header-box">
+    <h1>Page 3: Electronics Circuit Diagrams & Sunboard Projects</h1>
+    <a href="next.html" class="btn btn-gray">Previous Page</a>
+    <a href="indexx.Html" class="btn">Back to Home</a>
+  </div>
+
+  <!-- #1 60+60W Stereo Amplifier -->
+  <div class="project-card">
+    <div class="project-header" onclick="toggleBox('p1', 'b1')">
+      <h2 class="project-title">#1 60 + 60 Watt Stereo Amplifier</h2>
+      <span class="badge" id="b1">Show Diagram & Guide ▼</span>
+    </div>
+    <div class="content-area" id="p1">
+      <div class="diagram-box">
+        <svg viewBox="0 0 600 260" xmlns="http://w3.org">
+          <rect width="600" height="260" fill="#ffffff"/>
+          <!-- Power Supply -->
+          <rect x="20" y="30" width="110" height="60" rx="8" fill="#fce8e6" stroke="#d93025" stroke-width="2"/>
+          <text x="75" y="55" font-size="12" font-weight="bold" text-anchor="middle" fill="#c5221f">12V - 18V DC</text>
+          <text x="75" y="73" font-size="11" text-anchor="middle" fill="#333">Power Supply (5A)</text>
+          <!-- Potentiometer -->
+          <rect x="20" y="140" width="110" height="75" rx="8" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2"/>
+          <text x="75" y="162" font-size="12" font-weight="bold" text-anchor="middle" fill="#1967d2">10k / 47k Dual</text>
+          <text x="75" y="178" font-size="11" text-anchor="middle" fill="#333">Potentiometer</text>
+          <text x="75" y="196" font-size="10" text-anchor="middle" fill="#555">(Volume Control)</text>
+          <!-- Amplifier IC Board -->
+          <rect x="210" y="45" width="175" height="160" rx="10" fill="#fef7e0" stroke="#f9ab00" stroke-width="2.5"/>
+          <text x="297" y="72" font-size="13" font-weight="bold" text-anchor="middle" fill="#b06000">TA8258H / TDA7297</text>
+          <text x="297" y="90" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">60W + 60W Stereo IC</text>
+          <text x="297" y="115" font-size="11" text-anchor="middle" fill="#555">+ Large Aluminum Heatsink</text>
+          <text x="297" y="138" font-size="11" text-anchor="middle" fill="#555">+ 2200uF 25V Filter Cap</text>
+          <text x="297" y="160" font-size="11" text-anchor="middle" fill="#555">+ 0.22uF Input Capacitors</text>
+          <!-- Speakers -->
+          <rect x="460" y="35" width="120" height="70" rx="8" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="2"/>
+          <text x="520" y="65" font-size="12" font-weight="bold" text-anchor="middle" fill="#137333">Left Speaker</text>
+          <text x="520" y="83" font-size="11" text-anchor="middle" fill="#333">60W (4Ω / 8Ω)</text>
+          <rect x="460" y="145" width="120" height="70" rx="8" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="2"/>
+          <text x="520" y="175" font-size="12" font-weight="bold" text-anchor="middle" fill="#137333">Right Speaker</text>
+          <text x="520" y="193" font-size="11" text-anchor="middle" fill="#333">60W (4Ω / 8Ω)</text>
+          <!-- Wires -->
+          <line x1="130" y1="60" x2="210" y2="60" stroke="#d93025" stroke-width="2.5"/>
+          <line x1="130" y1="175" x2="210" y2="175" stroke="#1a73e8" stroke-width="2.5"/>
+          <line x1="385" y1="70" x2="460" y2="70" stroke="#1e8e3e" stroke-width="2.5"/>
+          <line x1="385" y1="180" x2="460" y2="180" stroke="#1e8e3e" stroke-width="2.5"/>
+        </svg>
+        <div class="diagram-caption">Figure 1: Budget 60W + 60W Stereo Amplifier Wiring Diagram</div>
+      </div>
+
+      <h3>સસ્તામાં સસ્તા ભાવમાં બનાવવાની સ્ટેપ-બાય-સ્ટેપ રીત:</h3>
+      <ol>
+        <li><strong>સૌથી સસ્તી IC પસંદ કરો:</strong> બજેટમાં 60+60 વોટ માટે <strong>TDA7297</strong> અથવા જૂના ટીવી બોર્ડમાંથી નીકળેલી <strong>Toshiba TA8258H</strong> IC સૌથી બેસ્ટ છે.</li>
+        <li><strong>હીટસિંક લગાવો:</strong> IC ગરમ ન થાય તે માટે તેની પાછળ મોટી એલ્યુમિનિયમ હીટસિંક સ્ક્રૂથી ટાઈટ ફિટ કરો.</li>
+        <li><strong>પોટેન્શિયોમીટર (Volume Control) જોડો:</strong> 10k અથવા 47k ડ્યુઅલ પોટેન્શિયોમીટરની ડાબી પિન (Pin 1) ને Ground (Negative) સાથે, વચ્ચેની પિન (Pin 2) ને 0.22µF કેપેસિટર દ્વારા IC ના Input સાથે, અને જમણી પિન (Pin 3) ને AUX કેબલના Left/Right વાયર સાથે જોડો.</li>
+        <li><strong>પાવર સપ્લાય:</strong> IC ના Vcc (+) અને GND (-) પર 2200µF 25V કેપેસિટર લગાવો અને 12V થી 18V (3A–5A) DC પાવર આપો.</li>
+        <li><strong>સ્પીકર આઉટપુટ:</strong> IC ના Left (+ / -) અને Right (+ / -) આઉટપુટ પિન પર 4Ω ના બે સ્પીકર જોડો.</li>
+      </ol>
+      <div class="sunboard-note">
+        <strong>Sunboard Box Marking:</strong> 5mm સનબોર્ડમાંથી 18cm × 12cm × 7cm નું બોક્સ કાપો. આગળના ભાગે પોટેન્શિયોમીટર માટે 7mm નું ગોળ કાણું અને પાછળ હીટસિંક બહાર રહે તેવો ચોરસ કટ મૂકો.
+      </div>
+    </div>
+  </div>
+
+  <!-- #2 Dual Input Auto-Switchover Inverter with Relay -->
+  <div class="project-card">
+    <div class="project-header" onclick="toggleBox('p2', 'b2')">
+      <h2 class="project-title">#2 Dual Input Auto-Switch Inverter (With Relay)</h2>
+      <span class="badge" id="b2">Show Diagram & Guide ▼</span>
+    </div>
+    <div class="content-area" id="p2">
+      <div class="diagram-box">
+        <svg viewBox="0 0 600 265" xmlns="http://w3.org">
+          <rect width="600" height="265" fill="#ffffff"/>
+          <!-- Input 1 -->
+          <rect x="20" y="25" width="130" height="65" rx="8" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2"/>
+          <text x="85" y="50" font-size="12" font-weight="bold" text-anchor="middle" fill="#1967d2">Input 1 (Primary)</text>
+          <text x="85" y="68" font-size="11" text-anchor="middle" fill="#333">12V Main Adapter</text>
+          <!-- Input 2 -->
+          <rect x="20" y="155" width="130" height="65" rx="8" fill="#fef7e0" stroke="#f9ab00" stroke-width="2"/>
+          <text x="85" y="180" font-size="12" font-weight="bold" text-anchor="middle" fill="#b06000">Input 2 (Backup)</text>
+          <text x="85" y="198" font-size="11" text-anchor="middle" fill="#333">12V Battery Supply</text>
+          <!-- 5-Pin Relay -->
+          <rect x="220" y="55" width="160" height="145" rx="10" fill="#f3e8fd" stroke="#8430ce" stroke-width="2.5"/>
+          <text x="300" y="80" font-size="13" font-weight="bold" text-anchor="middle" fill="#681da8">12V 5-Pin Relay</text>
+          <text x="300" y="105" font-size="11" text-anchor="middle" fill="#333">Coil1 &amp; Coil2 ← Input 1</text>
+          <text x="300" y="128" font-size="11" font-weight="bold" text-anchor="middle" fill="#1967d2">NO Pin ← Input 1 (+)</text>
+          <text x="300" y="150" font-size="11" font-weight="bold" text-anchor="middle" fill="#b06000">NC Pin ← Input 2 (+)</text>
+          <text x="300" y="175" font-size="11" font-weight="bold" text-anchor="middle" fill="#137333">COM Pin → Inverter Out</text>
+          <!-- Inverter Output -->
+          <rect x="445" y="85" width="135" height="85" rx="8" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="2"/>
+          <text x="512" y="115" font-size="12" font-weight="bold" text-anchor="middle" fill="#137333">Inverter Circuit</text>
+          <text x="512" y="135" font-size="11" text-anchor="middle" fill="#333">(BC547 + SW6N90)</text>
+          <text x="512" y="153" font-size="11" font-weight="bold" text-anchor="middle" fill="#137333">220V AC Output</text>
+          <!-- Lines -->
+          <line x1="150" y1="57" x2="220" y2="95" stroke="#1a73e8" stroke-width="2.5"/>
+          <line x1="150" y1="185" x2="220" y2="150" stroke="#f9ab00" stroke-width="2.5"/>
+          <line x1="380" y1="128" x2="445" y2="128" stroke="#1e8e3e" stroke-width="2.5"/>
+        </svg>
+        <div class="diagram-caption">Figure 2: Dual Input Automatic Relay Changeover + Inverter Circuit</div>
+      </div>
+
+      <h3>બે ઇનપુટ ઓટોમેટિક રિલે ઇન્વર્ટર બનાવવાની રીત:</h3>
+      <ol>
+        <li><strong>રિલે કોઈલ કનેક્શન:</strong> 12V 5-પિન રિલેની બંને કોઈલ પિન (Coil 1 અને Coil 2) ને <strong>Input 1 (મુખ્ય સપ્લાય)</strong> સાથે જોડો, અને કોઈલ પર ઉલટો 1N4007 ડાયોડ લગાવો.</li>
+        <li><strong>NO અને NC પિન વાયરિંગ:</strong> Input 1 નો પોઝિટિવ (+) વાયર રિલેની <strong>NO (Normally Open)</strong> પિન પર જોડો. Input 2 (બેકઅપ બેટરી) નો પોઝિટિવ (+) વાયર રિલેની <strong>NC (Normally Closed)</strong> પિન પર જોડો.</li>
+        <li><strong>ઓટોમેટિક સ્વિચિંગ:</strong> રિલેની <strong>COM (Common)</strong> પિનમાંથી નીકળતો વાયર તમારા ઇન્વર્ટર બોર્ડ (BC547 ઓસિલેટર + SW6N90 MOSFET + ટ્રાન્સફોર્મર) ના Input Positive પર આપો. બંને ઇનપુટના Negative (-) વાયર એકસાથે કોમન રાખો.</li>
+        <li><strong>કેવી રીતે કામ કરશે:</strong> જ્યાં સુધી Input 1 ચાલુ હશે ત્યાં સુધી રિલે ઓન રહેશે (COM → NO). જેવો Input 1 બંધ થશે કે તરત રિલે બંધ થઈને 0.01 સેકન્ડમાં Input 2 (COM → NC) ને ચાલુ કરી દેશે!</li>
+      </ol>
+      <div class="sunboard-note">
+        <strong>Sunboard Marking:</strong> સનબોર્ડ પર 20cm × 14cm નું બેઝ બોર્ડ કાપો. ડાબી બાજુ બે ઇનપુટ ટર્મિનલ માટે 2-2 કાણાં, વચ્ચે 5-પિન રિલે, અને જમણી બાજુ હીટસિંક સાથે MOSFET માટે માર્કિંગ કરો.
+      </div>
+    </div>
+  </div>
+
+  <!-- #3 Adjustable Variable Power Supply -->
+  <div class="project-card">
+    <div class="project-header" onclick="toggleBox('p3', 'b3')">
+      <h2 class="project-title">#3 Adjustable Variable Power Supply (1.2V - 25V)</h2>
+      <span class="badge" id="b3">Show Diagram & Guide ▼</span>
+    </div>
+    <div class="content-area" id="p3">
+      <div class="diagram-box">
+        <svg viewBox="0 0 600 250" xmlns="http://w3.org">
+          <rect width="600" height="250" fill="#ffffff"/>
+          <!-- Transformer & Bridge -->
+          <rect x="20" y="55" width="135" height="120" rx="8" fill="#fce8e6" stroke="#d93025" stroke-width="2"/>
+          <text x="87" y="82" font-size="12" font-weight="bold" text-anchor="middle" fill="#c5221f">24V Transformer</text>
+          <text x="87" y="102" font-size="11" text-anchor="middle" fill="#333">+ Bridge Rectifier</text>
+          <text x="87" y="122" font-size="11" text-anchor="middle" fill="#333">(D20XB80 / 1N5408)</text>
+          <text x="87" y="145" font-size="11" text-anchor="middle" fill="#333">+ 2200uF 50V Cap</text>
+          <!-- Regulator IC -->
+          <rect x="215" y="45" width="165" height="80" rx="8" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2.5"/>
+          <text x="297" y="72" font-size="13" font-weight="bold" text-anchor="middle" fill="#1967d2">LM317 / LM338 IC</text>
+          <text x="297" y="92" font-size="11" text-anchor="middle" fill="#333">Pin3: IN | Pin2: OUT</text>
+          <text x="297" y="110" font-size="11" text-anchor="middle" fill="#333">Pin1: ADJ (240Ω Res)</text>
+          <!-- Potentiometer -->
+          <rect x="215" y="150" width="165" height="65" rx="8" fill="#fef7e0" stroke="#f9ab00" stroke-width="2"/>
+          <text x="297" y="175" font-size="12" font-weight="bold" text-anchor="middle" fill="#b06000">10k Potentiometer</text>
+          <text x="297" y="195" font-size="11" text-anchor="middle" fill="#333">Voltage Adjust Knob</text>
+          <!-- Output -->
+          <rect x="440" y="65" width="140" height="100" rx="8" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="2"/>
+          <text x="510" y="95" font-size="12" font-weight="bold" text-anchor="middle" fill="#137333">Variable DC Out</text>
+          <text x="510" y="115" font-size="13" font-weight="bold" text-anchor="middle" fill="#1a73e8">1.25V to 25V</text>
+          <text x="510" y="138" font-size="11" text-anchor="middle" fill="#333">+ Digital Voltmeter</text>
+          <!-- Wires -->
+          <line x1="155" y1="85" x2="215" y2="85" stroke="#d93025" stroke-width="2.5"/>
+          <line x1="297" y1="125" x2="297" y2="150" stroke="#f9ab00" stroke-width="2.5"/>
+          <line x1="380" y1="95" x2="440" y2="95" stroke="#1e8e3e" stroke-width="2.5"/>
+        </svg>
+        <div class="diagram-caption">Figure 3: Adjustable 1.25V - 25V Variable DC Power Supply Diagram</div>
+      </div>
+
+      <h3>એડજસ્ટેબલ વેરીએબલ પાવર સપ્લાય બનાવવાની રીત:</h3>
+      <ol>
+        <li><strong>AC થી DC કન્વર્ઝન:</strong> 24V (3A) ટ્રાન્સફોર્મરના આઉટપુટને બ્રિજ રેક્ટિફાયર (D20XB80) સાથે જોડો અને DC ફિલ્ટર માટે 2200µF 50V કેપેસિટર લગાવો.</li>
+        <li><strong>LM317 / LM338 IC કનેક્શન:</strong> IC ને હીટસિંક પર લગાવો. કેપેસિટરનો પોઝિટિવ (+) વાયર IC ની <strong>Pin 3 (Input)</strong> પર આપો.</li>
+        <li><strong>વોલ્ટેજ કંટ્રોલ (10k Potentiometer):</strong> IC ની <strong>Pin 2 (Output)</strong> અને <strong>Pin 1 (Adjust)</strong> વચ્ચે 240Ω (અથવા 220Ω) નો રઝિસ્ટર લગાવો. હવે Pin 1 (Adjust) ને 10k પોટેન્શિયોમીટરની વચ્ચેની પિન સાથે અને પોટેન્શિયોમીટરની સાઈડ પિનને Ground (-) સાથે જોડો.</li>
+        <li><strong>આઉટપુટ અને વોલ્ટમીટર:</strong> Pin 2 (Output) પર 100µF 35V કેપેસિટર અને ડિજિટલ વોલ્ટમીટર જોડો—હવે નોબ ફેરવતા જ 1.25V થી 25V સુધી વોલ્ટેજ સેટ થશે.</li>
+      </ol>
+      <div class="sunboard-note">
+        <strong>Sunboard Front Panel Marking:</strong> સનબોર્ડના આગળના ભાગ પર ડિજિટલ વોલ્ટમીટર માટે 45mm × 26mm નો લંબચોરસ કટ, 10k પોટેન્શિયોમીટર માટે 7mm નું કાણું, અને લાલ-કાળા આઉટપુટ સોકેટ માટે 8mm ના બે કાણાં પાડો.
+      </div>
+    </div>
+  </div>
+
+  <!-- #4 DIY Mini Cooler with 775 Motor, Water Pump & Sunboard Marking -->
+  <div class="project-card">
+    <div class="project-header" onclick="toggleBox('p4', 'b4')">
+      <h2 class="project-title">#4 DIY Mini Cooler (775 Motor + Water Pump + Sunboard)</h2>
+      <span class="badge" id="b4">Show Diagram & Sunboard Plan ▼</span>
+    </div>
+    <div class="content-area" id="p4">
+      <div class="diagram-box">
+        <svg viewBox="0 0 600 330" xmlns="http://w3.org">
+          <rect width="600" height="330" fill="#ffffff"/>
+          <!-- Left: Electrical Wiring -->
+          <text x="145" y="22" font-size="13" font-weight="bold" text-anchor="middle" fill="#1a73e8">A. 12V Wiring &amp; Speed Control</text>
+          <!-- 12V Battery -->
+          <rect x="20" y="38" width="110" height="60" rx="8" fill="#fce8e6" stroke="#d93025" stroke-width="2"/>
+          <text x="75" y="63" font-size="12" font-weight="bold" text-anchor="middle" fill="#c5221f">12V Battery</text>
+          <text x="75" y="81" font-size="11" text-anchor="middle" fill="#333">(12V 7Ah / Li-ion)</text>
+          <!-- PWM Speed Controller -->
+          <rect x="165" y="38" width="125" height="60" rx="8" fill="#fef7e0" stroke="#f9ab00" stroke-width="2"/>
+          <text x="227" y="60" font-size="11" font-weight="bold" text-anchor="middle" fill="#b06000">Fan Speed Control</text>
+          <text x="227" y="76" font-size="10" text-anchor="middle" fill="#333">(PWM + Potentiometer)</text>
+          <!-- 775 DC Motor -->
+          <rect x="165" y="130" width="125" height="65" rx="8" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2"/>
+          <text x="227" y="155" font-size="12" font-weight="bold" text-anchor="middle" fill="#1967d2">775 DC Motor</text>
+          <text x="227" y="173" font-size="11" text-anchor="middle" fill="#333">+ High Speed Fan Blade</text>
+          <!-- Pump Switch & Water Pump -->
+          <rect x="20" y="130" width="110" height="55" rx="8" fill="#f3e8fd" stroke="#8430ce" stroke-width="2"/>
+          <text x="75" y="154" font-size="11" font-weight="bold" text-anchor="middle" fill="#681da8">Pump ON/OFF</text>
+          <text x="75" y="170" font-size="11" text-anchor="middle" fill="#333">Rocker Switch</text>
+
+          <rect x="20" y="215" width="110" height="60" rx="8" fill="#e0f7fa" stroke="#00838f" stroke-width="2"/>
+          <text x="75" y="240" font-size="11" font-weight="bold" text-anchor="middle" fill="#006064">12V Water Pump</text>
+          <text x="75" y="256" font-size="10" text-anchor="middle" fill="#333">(Inside Bottom Tank)</text>
+
+          <!-- Wiring Lines -->
+          <line x1="130" y1="68" x2="165" y2="68" stroke="#d93025" stroke-width="2.5"/>
+          <line x1="227" y1="98" x2="227" y2="130" stroke="#1a73e8" stroke-width="2.5"/>
+          <line x1="75" y1="98" x2="75" y2="130" stroke="#8430ce" stroke-width="2.5"/>
+          <line x1="75" y1="185" x2="75" y2="215" stroke="#00838f" stroke-width="2.5"/>
+
+          <!-- Divider -->
+          <line x1="310" y1="15" x2="310" y2="315" stroke="#dadce0" stroke-width="2" stroke-dasharray="5,5"/>
+
+          <!-- Right: Sunboard Body & Water Tank Marking -->
+          <text x="455" y="22" font-size="13" font-weight="bold" text-anchor="middle" fill="#137333">B. Sunboard Body &amp; Tank Plan</text>
+          <!-- Outer Sunboard Box -->
+          <rect x="340" y="38" width="230" height="245" rx="6" fill="#f8f9fa" stroke="#202124" stroke-width="2.5"/>
+          <text x="455" y="55" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Sunboard Body: 24cm (W) × 32cm (H)</text>
+          <!-- Top Water Drip Pipe -->
+          <rect x="355" y="64" width="200" height="14" rx="4" fill="#b2ebf2" stroke="#00838f" stroke-width="1.5"/>
+          <text x="455" y="74" font-size="9" font-weight="bold" text-anchor="middle" fill="#006064">Top Drip Pipe (Holes for Water Flow)</text>
+          <!-- Water Drops -->
+          <text x="455" y="92" font-size="11" text-anchor="middle" fill="#0288d1">💧  💧  💧  Cooling Pad (Back)  💧  💧</text>
+          <!-- Fan Circle Cutout -->
+          <circle cx="455
