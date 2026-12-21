@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Calculators & Laws of Electricity - Page 7</title>
+    <style>
+        :root {
+            --electric-blue: #0284c7;
+            --electric-blue-dark: #0369a1;
+            --electric-blue-light: #e0f2fe;
+            --lightning-amber: #f59e0b;
+            --lightning-amber-light: #fef3c7;
+            --dark-slate: #0f172a;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f9ff;
+            color: var(--dark-slate);
+            line-height: 1.6;
+        }
+        .header-bar {
+            max-width: 900px;
+            margin: 0 auto 20px auto;
+            background: #ffffff;
+            padding: 15px 20px;
+            border-radius: 10px;
+            border-top: 4px solid var(--lightning-amber);
+            border-bottom: 3px solid var(--electric-blue);
+            box-shadow: 0 3px 8px rgba(2, 132, 199, 0.12);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--electric-blue);
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 15px;
+        }
+        .nav-links a:hover {
+            color: var(--lightning-amber);
+        }
+        .jump-links a {
+            text-decoration: none;
+            background-color: var(--electric-blue);
+            color: #ffffff;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-left: 5px;
+            border-bottom: 2px solid var(--lightning-amber);
+        }
+        .jump-links a:hover {
+            background-color: var(--electric-blue-dark);
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto 30px auto;
+            background: #ffffff;
+            padding: 25px 30px;
+            border-radius: 12px;
+            border-top: 5px solid var(--electric-blue);
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.1);
+        }
+        h1 {
+            color: var(--electric-blue);
+            border-bottom: 3px solid var(--lightning-amber);
+            padding-bottom: 10px;
+            margin-top: 5px;
+            font-size: 26px;
+        }
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .calc-card {
+            background-color: #f8fafc;
+            border: 1px solid #bae6fd;
+            border-top: 4px solid var(--lightning-amber);
+            border-radius: 8px;
+            padding: 18px;
+        }
+        .calc-card h2 {
+            margin: 0 0 12px 0;
+            font-size: 18px;
+            color: var(--electric-blue);
+        }
+        .form-group {
+            margin-bottom: 10px;
+        }
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: var(--dark-slate);
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #7dd3fc;
+            border-radius: 6px;
+            font-size: 14px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+        }
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: var(--lightning-amber);
+        }
+        .calc-btn {
+            width: 100%;
+            background-color: var(--electric-blue);
+            color: #ffffff;
+            border: none;
+            border-bottom: 3px solid var(--lightning-amber);
+            padding: 10px;
+            margin-top: 6px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .calc-btn:hover {
+            background-color: var(--electric-blue-dark);
+        }
+        .result-box {
+            margin-top: 12px;
+            padding: 10px;
+            background-color: var(--lightning-amber-light);
+            border: 1px solid var(--lightning-amber);
+            color: var(--dark-slate);
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 14px;
+            text-align: center;
+        }
+        .law-card {
+            border-left: 5px solid var(--electric-blue);
+            background-color: #f8fafc;
+            padding: 16px 20px;
+            margin-bottom: 18px;
+            border-radius: 0 8px 8px 0;
+            border-top: 1px solid #e0f2fe;
+            border-right: 1px solid #e0f2fe;
+            border-bottom: 1px solid #e0f2fe;
+        }
+        .law-card h2 {
+            margin: 0 0 8px 0;
+            color: var(--electric-blue);
+            font-size: 19px;
+        }
+        .formula {
+            display: inline-block;
+            background-color: var(--lightning-amber-light);
+            border: 1px solid var(--lightning-amber);
+            padding: 3px 10px;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 15px;
+            font-weight: bold;
+            color: var(--dark-slate);
+            margin: 4px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #bae6fd;
+            padding: 9px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: var(--electric-blue);
+            color: #ffffff;
+            border-bottom: 3px solid var(--lightning-amber);
+        }
+        tr:nth-child(even) {
+            background-color: #f0f9ff;
+        }
+        ul {
+            margin: 8px 0 0 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .safety-box {
+            background-color: var(--lightning-amber-light);
+            border-left: 5px solid var(--lightning-amber);
+            border-top: 1px solid #fde68a;
+            border-right: 1px solid #fde68a;
+            border-bottom: 1px solid #fde68a;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 20px;
+        }
+        .safety-box h2 {
+            margin-top: 0;
+            color: var(--electric-blue-dark);
+            font-size: 19px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-bar">
+        <div class="nav-links">
+            <a href="index.html">← Home</a>
+            <a href="page6.html">← Page 6</a>
+        </div>
+        <div class="jump-links">
+            <a href="#calculators">⚡ Live Calculators</a>
+            <a href="#symbols">🔌 Symbols</a>
+            <a href="#electricity-laws">📘 Laws of Electricity</a>
+        </div>
+    </div>
+
+    <!-- PART 1: INTERACTIVE ELECTRONICS CALCULATORS -->
+    <div class="container" id="calculators">
+        <h1>⚡ Interactive Electronics Calculators</h1>
+        <p>Calculate resistor color codes, voltage, current, LED series resistors, and monthly electricity units instantly.</p>
+
+        <div class="calc-grid">
+            <!-- 1. RESISTOR COLOR CODE CALCULATOR -->
+            <div class="calc-card">
+                <h2>1. 4-Band Resistor Calculator</h2>
+                <div class="form-group">
+                    <label>Band 1 (1st Digit)</label>
+                    <select id="b1">
+                        <option value="1" selected>Brown (1)</option>
+                        <option value="2">Red (2)</option>
+                        <option value="3">Orange (3)</option>
+                        <option value="4">Yellow (4)</option>
+                        <option value="5">Green (5)</option>
+                        <option value="6">Blue (6)</option>
+                        <option value="7">Violet (7)</option>
+                        <option value="8">Grey (8)</option>
+                        <option value="9">White (9)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Band 2 (2nd Digit)</label>
+                    <select id="b2">
+                        <option value="0" selected>Black (0)</option>
+                        <option value="1">Brown (1)</option>
+                        <option value="2">Red (2)</option>
+                        <option value="3">Orange (3)</option>
+                        <option value="4">Yellow (4)</option>
+                        <option value="5">Green (5)</option>
+                        <option value="6">Blue (6)</option>
+                        <option value="7">Violet (7)</option>
+                        <option value="8">Grey (8)</option>
+                        <option value="9">White (9)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Band 3 (Multiplier)</label>
+                    <select id="b3">
+                        <option value="1">Black (×1 Ω)</option>
+                        <option value="10">Brown (×10 Ω)</option>
+                        <option value="100" selected>Red (×100 Ω)</option>
+                        <option value="1000">Orange (×1 kΩ)</option>
+                        <option value="10000">Yellow (×10 kΩ)</option>
+                        <option value="100000">Green (×100 kΩ)</option>
+                        <option value="1000000">Blue (×1 MΩ)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Band 4 (Tolerance)</label>
+                    <select id="b4">
+                        <option value="±5%" selected>Gold (±5%)</option>
+                        <option value="±10%">Silver (±10%)</option>
+                        <option value="±1%">Brown (±1%)</option>
+                    </select>
+                </div>
+                <button class="calc-btn" onclick="calcResistor()">Calculate Resistance</button>
+                <div class="result-box" id="res-result">1 kΩ ±5%</div>
+            </div>
+
+            <!-- 2. OHM'S LAW CALCULATOR -->
+            <div class="calc-card">
+                <h2>2. Ohm's Law Calculator (V = I × R)</h2>
+                <p style="font-size:12px; color:#475569; margin-top:0;">Enter any 2 values to find the 3rd:</p>
+                <div class="form-group">
+                    <label>Voltage (V in Volts)</label>
+                    <input type="number" id="ohm-v" placeholder="e.g. 12">
+                </div>
+                <div class="form-group">
+                    <label>Current (I in Amperes)</label>
+                    <input type="number" id="ohm-i" placeholder="e.g. 2">
+                </div>
+                <div class="form-group">
+                    <label>Resistance (R in Ohms Ω)</label>
+                    <input type="number" id="ohm-r" placeholder="Leave blank to find R">
+                </div>
+                <button class="calc-btn" onclick="calcOhms()">Calculate Missing Value</button>
+                <div class="result-box" id="ohm-result">Result will appear here</div>
+            </div>
+
+            <!-- 3. LED SERIES RESISTOR CALCULATOR -->
+            <div class="calc-card">
+                <h2>3. LED Resistor Calculator</h2>
+                <div class="form-group">
+                    <label>Supply Voltage (Vs in Volts)</label>
+                    <input type="number" id="led-vs" value="5">
+                </div>
+                <div class="form-group">
+                    <label>LED Forward Voltage (Vf in Volts)</label>
+                    <input type="number" id="led-vf" value="2.0" step="0.1">
+                </div>
+                <div class="form-group">
+                    <label>LED Current (If in mA)</label>
+                    <input type="number" id="led-if" value="20">
+                </div>
+                <button class="calc-btn" onclick="calcLED()">Calculate LED Resistor</button>
+                <div class="result-box" id="led-result">Recommended: 150 Ω</div>
+            </div>
+
+            <!-- 4. SERIES & PARALLEL RESISTOR CALCULATOR -->
+            <div class="calc-card">
+                <h2>4. Series & Parallel Resistors</h2>
+                <div class="form-group">
+                    <label>Resistor R1 (in Ω)</label>
+                    <input type="number" id="sp-r1" value="100">
+                </div>
+                <div class="form-group">
+                    <label>Resistor R2 (in Ω)</label>
+                    <input type="number" id="sp-r2" value="100">
+                </div>
+                <button class="calc-btn" onclick="calcSP()">Calculate Total Resistance</button>
+                <div class="result-box" id="sp-result">Series: 200 Ω | Parallel: 50 Ω</div>
+            </div>
+
+            <!-- 5. ELECTRICAL POWER & ENERGY BILL CALCULATOR -->
+            <div class="calc-card">
+                <h2>5. Power & Electricity Bill Calculator</h2>
+                <div class="form-group">
+                    <label>Appliance Power (Watts)</label>
+                    <input type="number" id="bill-w" value="100">
+                </div>
+                <div class="form-group">
+                    <label>Usage Hours per Day</label>
+                    <input type="number" id="bill-h" value="5">
+                </div>
+                <div class="form-group">
+                    <label>Cost per Unit (₹ per kWh)</label>
+                    <input type="number" id="bill-rate" value="7">
+                </div>
+                <button class="calc-btn" onclick="calcBill()">Calculate 30-Day Bill</button>
+                <div class="result-box" id="bill-result">15 Units (kWh) = ₹ 105 / month</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PART 2: COMMON CIRCUIT SYMBOLS -->
+    <div class="container" id="symbols">
+        <h1>🔌 Common Electrical & Electronic Symbols</h1>
+        <table>
+            <tr>
+                <th>Component</th>
+                <th>Symbol / Appearance</th>
+                <th>Function in Circuit</th>
+            </tr>
+            <tr>
+                <td><strong>Electric Cell & Battery</strong></td>
+                <td>Long line (+) & Short thick line (–)</td>
+                <td>Provides DC potential difference (Voltage)</td>
+            </tr>
+            <tr>
+                <td><strong>Resistor & Variable Resistor</strong></td>
+                <td>Zig-zag line / Zig-zag with arrow</td>
+                <td>Opposes current flow / Adjusts resistance</td>
+            </tr>
+            <tr>
+                <td><strong>Ammeter & Voltmeter</strong></td>
+                <td>Circle with <strong>(A)</strong> / Circle with <strong>(V)</strong></td>
+                <td>Ammeter measures Current (Series); Voltmeter measures Voltage (Parallel)</td>
+            </tr>
+            <tr>
+                <td><strong>Diode & LED</strong></td>
+                <td>Triangle pointing to bar / With outward arrows</td>
+                <td>Allows one-way current flow / Emits light</td>
+            </tr>
+            <tr>
+                <td><strong>Transistor (NPN / PNP) & MOSFET</strong></td>
+                <td>3-terminal semiconductor (B-C-E / G-D-S)</td>
+                <td>Electronic switching and signal amplification</td>
+            </tr>
+            <tr>
+                <td><strong>Electric Fuse & Switch</strong></td>
+                <td>Rectangular box with wire through it</td>
+                <td>Protects circuit from excess current & short circuits</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- PART 3: COMPLETE LAWS OF ELECTRICITY (FROM ALL NOTES) -->
+    <div class="container" id="electricity-laws">
+        <h1>📘 Complete Laws of Electricity & Magnetism</h1>
+        <p>A complete physics and electronics reference covering current, voltage, Ohm's Law, resistivity, series/parallel circuits, Joule's heating law, Kirchhoff's laws, and household safety.</p>
+
+        <div class="law-card">
+            <h2>1. Electric Charge (Q) & Electric Current (I)</h2>
+            <ul>
+                <li><strong>Electric Charge (Q):</strong> SI Unit is <strong>Coulomb (C)</strong>. Charge on 1 electron = <span class="formula">1.6 × 10⁻¹⁹ C</span> (1 Coulomb ≈ 6.25 × 10¹⁸ electrons).</li>
+                <li><strong>Electric Current (I):</strong> Rate of flow of electric charge. SI Unit: <strong>Ampere (A)</strong>. <span class="formula">I = Q / t</span></li>
+                <li><strong>Direction of Current:</strong> Conventional current flows from Positive (+) to Negative (–), while actual electrons flow from Negative (–) to Positive (+).</li>
+            </ul>
+        </div>
+
+        <div class="law-card">
+            <h2>2. Potential Difference (V) & Ohm's Law</h2>
+            <ul>
+                <li><strong>Potential Difference (V):</strong> Work done per unit charge. SI Unit: <strong>Volt (V)</strong>. <span class="formula">V = W / Q</span></li>
+                <li><strong>Ohm's Law (Georg Simon Ohm):</strong> At constant temperature, current (I) is directly proportional to potential difference (V). <span class="formula">V = I × R</span> &nbsp;|&nbsp; <span class="formula">I = V / R</span> &nbsp;|&nbsp; <span class="formula">R = V / I</span></li>
+                <li><strong>Ohmic vs. Non-Ohmic Conductors:</strong> Ohmic conductors (metals) have a straight-line V–I graph with constant slope (Resistance). Non-ohmic conductors (diodes, semiconductors) have a curved V–I graph.</li>
+            </ul>
+        </div>
+
+        <div class="law-card">
+            <h2>3. Resistance (R) & Factors Affecting Resistance</h2>
+            <p>Resistance opposes the flow of current (SI Unit: <strong>Ohm Ω</strong>). Formula: <span class="formula">R = ρ × (L / A)</span></p>
+            <ul>
+                <li><strong>Length (L):</strong> Directly proportional (<span class="formula">R ∝ L</span>). Longer wire = more resistance.</li>
+                <li><strong>Cross-Sectional Area (A):</strong> Inversely proportional (<span class="formula">R ∝ 1 / A</span>). Thick wires have low resistance and carry heavy current safely without overheating.</li>
+                <li><strong>Material Resistivity (ρ):</strong> Copper (1.6 × 10⁻⁸ Ω·m) and Silver have very low resistivity for wiring; Nichrome alloy has high resistivity for heating coils.</li>
+                <li><strong>Temperature:</strong> Resistance increases with temperature in metals, while it decreases with temperature in semiconductors.</li>
+            </ul>
+        </div>
+
+        <div class="law-card">
+            <h2>4. Series vs. Parallel Combination of Resistors</h2>
+            <table>
+                <tr>
+                    <th>Basis</th>
+                    <th>Series Combination</th>
+                    <th>Parallel Combination</th>
+                </tr>
+                <tr>
+                    <td><strong>Connection Path</strong></td>
+                    <td>End-to-end in a single path</td>
+                    <td>Across two common points (multiple paths)</td>
+                </tr>
+                <tr>
+                    <td><strong>Current (I)</strong></td>
+                    <td>Same through all resistors</td>
+                    <td>Divides across branches (<span class="formula">I = I₁ + I₂ + I₃</span>)</td>
+                </tr>
+                <tr>
+                    <td><strong>Voltage (V)</strong></td>
+                    <td>Divides across resistors (<span class="formula">V = V₁ + V₂ + V₃</span>)</td>
+                    <td>Same across every resistor</td>
+                </tr>
+                <tr>
+                    <td><strong>Equivalent Resistance</
