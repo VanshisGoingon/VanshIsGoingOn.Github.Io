@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Lab Projects (1–13) - Page 5</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f7f6;
+            color: #333333;
+            line-height: 1.6;
+        }
+        .header-bar {
+            max-width: 850px;
+            margin: 0 auto 20px auto;
+            background: #ffffff;
+            padding: 15px 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+        .nav-home {
+            text-decoration: none;
+            color: #0066cc;
+            font-weight: bold;
+            font-size: 16px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+        .quick-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .quick-links a {
+            text-decoration: none;
+            background-color: #e8f0fe;
+            color: #1a73e8;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .quick-links a:hover {
+            background-color: #d2e3fc;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto 30px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #1a73e8;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-top: 5px;
+            font-size: 24px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 22px;
+            font-size: 18px;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #e8f0fe;
+            color: #1a73e8;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        ul, ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .note-box {
+            background-color: #fff8e1;
+            border-left: 4px solid #ffb300;
+            padding: 12px 15px;
+            margin-top: 18px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .formula-box {
+            background-color: #f1f8ff;
+            border-left: 4px solid #1a73e8;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-family: monospace;
+            font-size: 14px;
+            border-radius: 4px;
+        }
+        pre {
+            background-color: #1e1e1e;
+            color: #d4d4d4;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #dddddd;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f5f9;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-bar">
+        <a href="index.html" class="nav-home">← Back to Home</a>
+        <div class="quick-links">
+            <a href="#proj1">#1 Thermoelectric Gen</a>
+            <a href="#proj2">#2 Digital Voltmeter</a>
+            <a href="#proj3">#3 Frequency Counter</a>
+            <a href="#proj4">#4 Mini Oscilloscope</a>
+            <a href="#proj5">#5 Function Generator</a>
+            <a href="#proj6">#6 Component Tester</a>
+            <a href="#proj7">#7 Adjustable DC Supply</a>
+            <a href="#proj8">#8 Logic Probe</a>
+            <a href="#proj9">#9 Continuity & Short Tester</a>
+            <a href="#proj10">#10 PWM Motor Controller</a>
+            <a href="#proj11">#11 Battery Capacity Tester</a>
+            <a href="#proj12">#12 ESR Meter</a>
+            <a href="#proj13">#13 Soldering Station</a>
+        </div>
+    </div>
+
+    <!-- PROJECT #1 -->
+    <div class="container" id="proj1">
+        <span class="badge">Project #1</span>
+        <h1>DIY Thermoelectric Generator</h1>
+        <p>Generates DC electricity directly from temperature differences using a Peltier module (Seebeck Effect) and steps up the voltage to light up an LED.</p>
+        <h2>Components Required</h2>
+        <ul>
+            <li><strong>Peltier Module (TEC1-12706):</strong> 1 pc</li>
+            <li><strong>DC-DC Boost Converter Module:</strong> 1 pc</li>
+            <li><strong>Aluminum Heatsink & Cooling Fan:</strong> 1 set</li>
+            <li><strong>Water Blocks, Tubing & Mini Submersible Pump:</strong> For cold water circulation</li>
+            <li><strong>Red LED & Two Water Containers:</strong> Hot water (bottom) and ice water (top)</li>
+        </ul>
+        <h2>Working Principle</h2>
+        <ol>
+            <li>Ice-cold water circulates through the top heatsink block while hot water heats the bottom side of the Peltier module.</li>
+            <li>The temperature gradient produces a small DC voltage, which is stepped up by the boost converter to power the red LED.</li>
+        </ol>
+    </div>
+
+    <!-- PROJECT #2 -->
+    <div class="container" id="proj2">
+        <span class="badge">Project #2</span>
+        <h1>Digital Voltmeter (0–25V) using Arduino</h1>
+        <p>Measures DC voltage from 0V to 25V (up to ~55V max with this divider) and displays it digitally on a 16×2 I2C LCD screen.</p>
+        <h2>Components & Connections</h2>
+        <ul>
+            <li><strong>Components:</strong> Arduino UNO/Nano, 16×2 I2C LCD, 100 kΩ Resistor (R1), 10 kΩ Resistor (R2).</li>
+            <li><strong>LCD (I2C):</strong> VCC → 5V, GND → GND, SDA → A4, SCL → A5.</li>
+            <li><strong>Voltage Divider:</strong> Vin (+) → R1 (100 kΩ) → Pin A0 → R2 (10 kΩ) → GND.</li>
+        </ul>
+        <div class="formula-box">
+            V_adc = (ADC_Value × 5.0) / 1023 &nbsp;|&nbsp; V_in = V_adc × ((R1 + R2) / R2)
+        </div>
+        <h2>Arduino Code</h2>
+        <pre><code>#include &lt;LiquidCrystal_I2C.h&gt;
+#define VIN A0
+const float R1 = 100000.0;
+const float R2 = 10000.0;
+const float VREF = 5.0;
+LiquidCrystal_I2C lcd(0x27, 16, 2);
+
+void setup() {
+  lcd.init(); lcd.backlight();
+  lcd.setCursor(0, 0); lcd.print("DC Voltmeter");
+}
+
+void loop() {
+  int adc = analogRead(VIN);
+  float v_adc = (adc * VREF) / 1023.0;
+  float v_in = v_adc * (R1 + R2) / R2;
+  lcd.setCursor(0, 1);
+  lcd.print("V = "); lcd.print(v_in, 2); lcd.print(" V   ");
+  delay(500);
+}</code></pre>
+    </div>
+
+    <!-- PROJECT #3 -->
+    <div class="container" id="proj3">
+        <span class="badge">Project #3</span>
+        <h1>Digital Frequency Counter using Arduino</h1>
+        <p>Measures the frequency (in Hz) of a 0–5V digital/square wave signal using hardware interrupts and displays the result on a 16×2 I2C LCD.</p>
+        <h2>Components & Connections</h2>
+        <ul>
+            <li><strong>Components:</strong> Arduino UNO/Nano, 16×2 I2C LCD, 74HC14 Schmitt Trigger IC, 10 kΩ Resistor, 0.1 µF Capacitor, BNC Jack.</li>
+            <li><strong>Signal Input:</strong> Signal In (0–5V) → 10 kΩ Resistor & 0.1 µF Cap (to GND) → 74HC14 Input → Clean Output to Arduino Pin <strong>D2</strong>.</li>
+            <li><strong>LCD (I2C):</strong> VCC → 5V, GND → GND, SDA → A4, SCL → A5.</li>
+        </ul>
+        <div class="formula-box">
+            Frequency (f) = Pulse Count (N) / Gate Time in Seconds (T)
+        </div>
+        <h2>Arduino Code</h2>
+        <pre><code>#include &lt;LiquidCrystal_I2C.h&gt;
+const int sigPin = 2;
+LiquidCrystal_I2C lcd(0x27, 16, 2);
+volatile unsigned long pulseCount = 0;
+unsigned long lastTime = 0;
+const unsigned long gateTime = 1000;
+
+void setup() {
+  lcd.init(); lcd.backlight();
+  pinMode(sigPin, INPUT);
+  attachInterrupt(digitalPinToInterrupt(sigPin), countPulse, RISING);
+  lcd.setCursor(0, 0); lcd.print("Frequency Counter");
+}
+
+void loop() {
+  if (millis() - lastTime &gt;= gateTime) {
+    noInterrupts();
+    unsigned long count = pulseCount;
+    pulseCount = 0;
+    interrupts();
+    float freq = count / (gateTime / 1000.0);
+    lcd.setCursor(0, 1);
+    lcd.print("Freq: "); lcd.print(freq, 1); lcd.print(" Hz   ");
+    lastTime = millis();
+  }
+}
+
+void countPulse() { pulseCount++; }</code></pre>
+    </div>
+
+    <!-- PROJECT #4 -->
+    <div class="container" id="proj4">
+        <span class="badge">Project #4</span>
+        <h1>Mini Digital Oscilloscope (Arduino + OLED)</h1>
+        <p>A compact, low-cost Arduino Nano oscilloscope capable of plotting real-time low-frequency waveforms (0–20 kHz, 0–5V) on a 128×64 SSD1306 OLED screen.</p>
+        <h2>Components Required</h2>
+        <ul>
+            <li><strong>Arduino Nano (or UNO):</strong> 1 pc</li>
+            <li><strong>0.96" OLED Display (128×64, SSD1306 I2C):</strong> 1 pc</li>
+            <li><strong>Protection & Divider Parts:</strong> 100 kΩ Resistors (2 pcs) and 1N4148 Clamping Diodes (2 pcs)</li>
+            <li><strong>Breadboard & Jumper Wires</strong></li>
+        </ul>
+        <h2>Pin Connections</h2>
+        <table>
+            <tr><th>Arduino Nano</th><th>Connection</th></tr>
+            <tr><td>A0</td><td>Oscilloscope Input (from 100 kΩ protection circuit)</td></tr>
+            <tr><td>A4 (SDA)</td><td>OLED SDA</td></tr>
+            <tr><td>A5 (SCL)</td><td>OLED SCL</td></tr>
+            <tr><td>5V / GND</td><td>OLED VCC / GND</td></tr>
+        </table>
+        <h2>Arduino Code</h2>
+        <pre><code>#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+#define SCREEN_W 128
+#define SCREEN_H 64
+Adafruit_SSD1306 oled(SCREEN_W, SCREEN_H, &amp;Wire, -1);
+
+const int analogPin = A0;
+const int samples = 128;
+int buf[samples];
+
+float vref = 5.0;
+float vDiv = 1.0;
+float tDiv_ms = 5.0;
+
+void setup() {
+  oled.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  oled.clearDisplay();
+  oled.setTextSize(1);
+  oled.setTextColor(SSD1306_WHITE);
+  oled.display();
+}
+
+void loop() {
+  for (int i = 0; i &lt; samples; i++) {
+    buf[i] = analogRead(analogPin);
+  }
+  oled.clearDisplay();
+  oled.setCursor(0, 0);
+  oled.print("CH1 "); oled.print(vDiv, 2); oled.print(" V/div ");
+  oled.print("Time "); oled.print(tDiv_ms, 1); oled.print(" ms/div");
+  oled.drawFastHLine(0, SCREEN_H / 2, SCREEN_W, SSD1306_WHITE);
+
+  float scale = (vDiv / vref) * SCREEN_H / 2.0;
+  for (int i = 1; i &lt; samples; i++) {
+    int y1 = SCREEN_H / 2 - (buf[i - 1] - 512) * scale / 512.0;
+    int y2 = SCREEN_H / 2 - (buf[i] - 512) * scale / 512.0;
+    oled.drawLine(i - 1, y1, i, y2, SSD1306_WHITE);
+  }
+  oled.display();
+  delayMicroseconds(50);
+}</code></pre>
+        <div class="note-box">
+            <strong>Safety Note:</strong> Keep input within 0–5V using a resistor divider and 1N4148 clamping diodes to protect the Arduino ADC pin.
+        </div>
+    </div>
+
+    <!-- PROJECT #5 -->
+    <div class="container" id="proj5">
+        <span class="badge">Project #5</span>
+        <h1>DDS Function Generator (AD9833 + Arduino)</h1>
+        <p>Generates precise Sine, Square, and Triangle waveforms across a wide frequency range (1 Hz to 12 MHz) using the AD9833 Direct Digital Synthesis (DDS) module.</p>
+        <h2>Components Required</h2>
+        <ul>
+            <li><strong>Arduino Nano (ATmega328P):</strong> 1 pc</li>
+            <li><strong>AD9833 DDS Signal Generator Module:</strong> 1 pc</li>
+            <li><strong>16×2 I2C LCD (or 0.96" I2C OLED):</strong> 1 pc</li>
+            <li><strong>Rotary Encoder & Push Button:</strong> For frequency and waveform selection</li>
+            <li><strong>BNC / SMA Output Connector & Enclosure</strong></li>
+        </ul>
+        <h2>Pin Connections</h2>
+        <table>
+            <tr><th>Arduino Pin</th><th>Module / Component</th></tr>
+            <tr><td>D10</td><td>AD9833 – FSYNC (CS)</td></tr>
+            <tr><td>D11</td><td>AD9833 – SDATA (MOSI)</td></tr>
+            <tr><td>D13</td><td>AD9833 – SCLK</td></tr>
+            <tr><td>D2 / D3 / D4</td><td>Rotary Encoder – CLK (A) / DT (B) / SW</td></tr>
+            <tr><td>D5</td><td>Waveform Select Push Button</td></tr>
+            <tr><td>A4 (SDA) / A5 (SCL)</td><td>LCD / OLED Display (I2C)</td></tr>
+        </table>
+        <h2>Arduino Code</h2>
+        <pre><code>#include &lt;SPI.h&gt;
+#include &lt;Adafruit_AD9833.h&gt;
+#include &lt;LiquidCrystal_I2C.h&gt;
+
+#define ENC_A 2
+#define ENC_B 3
+#define ENC_SW 4
+#define WAVE_BTN 5
+#define FSYNC 10
+
+Adafruit_AD9833 generator = Adafruit_AD9833(FSYNC);
+LiquidCrystal_I2C lcd(0x27, 16, 2);
+
+uint32_t frequency = 1000;
+uint32_t step = 100;
+uint8_t waveform = 0; // 0: Sine, 1: Square, 2: Triangle
+int lastA = HIGH;
+
+void setup() {
+  pinMode(ENC_A, INPUT);
+  pinMode(ENC_B, INPUT);
+  pinMode(ENC_SW, INPUT_PULLUP);
+  pinMode(WAVE_BTN, INPUT_PULLUP);
+  lcd.init(); lcd.backlight();
+  generator.begin();
+  generator.setFrequency(frequency);
+  setWaveform();
+  updateLCD();
+}
+
+void loop() {
+  int a = digitalRead(ENC_A);
+  if (a != lastA) {
+    if (digitalRead(ENC_B) != a) frequency += step;
+    else if (frequency &gt; step) frequency -= step;
+    frequency = constrain(frequency, 1, 12000000UL);
+    generator.setFrequency(frequency);
+    updateLCD();
+  }
+  lastA = a;
+
+  if (digitalRead(WAVE_BTN) == LOW) {
+    waveform = (waveform + 1) % 3;
+    setWaveform();
+    updateLCD();
+    delay(250);
+  }
+}
+
+void setWaveform() {
+  switch (waveform) {
+    case 0: generator.setOutputMode(AD9833_MODE_SINE); break;
+    case 1: generator.setOutputMode(AD9833_MODE_SQUARE1); break;
+    case 2: generator.setOutputMode(AD9833_MODE_TRIANGLE); break;
+  }
+}
+
+void updateLCD() {
+  lcd.setCursor(0, 0); lcd.print("Function Generator");
+  lcd.setCursor(0, 1);
+  const char* w[] = {"Sine", "Square", "Triangle"};
+  lcd.print(w[waveform]); lcd.print(" "); lcd.print(frequency); lcd.print(" Hz    ");
+}</code></pre>
+    </div>
+
+    <!-- PROJECT #6 -->
+    <div class="container" id="proj6">
+        <span class="badge">Project #6</span>
+        <h1>Universal Electronic Component Tester</h1>
+        <p>Automatically detects, identifies pinouts, and measures values for Resistors, Capacitors, Diodes, LEDs, BJTs, and MOSFETs using an Arduino Nano.</p>
+        <h2>Components Required</h2>
+        <ul>
+            <li><strong>Arduino Nano (ATmega328P):</strong> 1 pc</li>
+            <li><strong>16×2 I2C LCD Display:</strong> 1 pc</li>
+            <li><strong>Resistors:</strong> 680 Ω (3 pcs, 1/4W) and 10 kΩ (3 pcs, 1/4W)</li>
+            <li><strong>3-Pin ZIF Test Socket, Push Button & Power Switch</strong></li>
+        </ul>
+        <h2>Circuit Connections</h2>
+        <ul>
+            <li><strong>Test Terminals (T1, T2, T3):</strong> Connect D5, D6, and D7 through three <strong>680 Ω resistors</strong> to T1, T2, and T3 respectively.</li>
+            <li><strong>ADC Sensing Lines:</strong> Connect A0, A1, and A2 directly to T1, T2, and T3, along with <strong>10 kΩ pull-down resistors</strong> to GND.</li>
+            <li><strong>LCD (I2C):</strong> SDA → A4, SCL → A5, VCC → 5V, GND → GND.</li>
+        </ul>
+        <h2>Measurement Formulas</h2>
+        <div class="formula-box">
+            Resistance: R_x = R_REF × V_ADC / (V_REF - V_ADC)<br>
+            Capacitance (at 63% charge): C = t / R_REF &nbsp;|&nbsp; Transistor Gain: h_FE = I_C / I_B
+        </div>
+        <h2>Arduino Key Firmware Logic</h2>
+        <pre><code>#include &lt;LiquidCrystal_I2C.h&gt;
+LiquidCrystal_I2C lcd(0x27, 16, 2);
+
+const byte TP1 = A0, TP2 = A1, TP3 = A2;
+const byte CHARGE = 5, DISCHARGE = 9;
+const float VREF = 5.0;
+const float RREF = 100000.0;
+
+void setup() {
+  lcd.init(); lcd.backlight();
+  pinMode(CHARGE, OUTPUT);
+  pinMode(DISCHARGE, OUTPUT);
+  dischargeAll();
+  lcd.print("Component Tester");
+}
+
+void loop() {
+  dischargeAll();
+  byte type = identifyComponent();
+  switch (type) {
+    case 1: measureResistor(); break;
+    case 2: measureCapacitor(); break;
+    case 3: testDiodeLed(); break;
+    case 4: testTransistor(); break;
+    default: lcd.setCursor(0, 1); lcd.print("No/Unknown Part ");
+  }
+  delay(1500);
+}</code></pre>
+        <div class="note-box">
+            <strong>Safety Limit:</strong> Always discharge capacitors completely before inserting them into the ZIF test socket to avoid damaging the microcontroller pins.
+        </div>
+    </div>
+
+    <!-- PROJECT #7 -->
+    <div class="container" id="proj7">
+        <span class="badge">Project #7</span>
+        <h1>Adjustable Bench DC Power Supply (0–30V, 0–3A)</h1>
+        <p>A regulated variable DC bench power supply featuring adjustable output voltage (0–30V) and adjustable current limiting (0–3A) with a digital Volt/Amp display.</p>
+        <h2>Build Option A: Buck Converter Module (LM2596)</h2>
+        <ul>
+            <li><strong>Input:</strong> 18–24V DC (≥ 5A) through a 5A input fuse.</li>
+            <li><strong>Regulator:</strong> LM2596 CC/CV Buck Module with external 10 kΩ potentiometers for <strong>V-ADJ</strong> (Voltage) and <strong>I-LIM</strong> (Current Limit).</li>
+            <li><strong>Display:</strong> Digital dual LED Volt-Amp meter connected at the output terminals.</li>
+        </ul>
+        <h2>Build Option B: Linear Regulator Circuit (LM317T)</h2>
+        <table>
+            <tr><th>Ref</th><th>Component</th><th>Value / Specification</th></tr>
+            <tr><td>U1</td><td>Voltage Regulator IC</td><td>LM317T (with heatsink)</td></tr>
+            <tr><td>D1 / D2</td><td>Protection Diodes</td><td>1N5408 (Reverse) & 1N4007 (Output-to-Input)</td></tr>
+            <tr><td>R1 / R2</td><td>Voltage Divider</td><td>240 Ω (1/4W) & 5 kΩ Linear Potentiometer</td></tr>
+            <tr><td>Rs / R3</td><td>Current Limiter</td><td>0.22 Ω (5W) Sense Resistor & 1 kΩ Potentiometer</td></tr>
+            <tr><td>C1 / C2 / C3</td><td>Filter Capacitors</td><td>4700 µF (35V), 10 µF (25V), 100 µF (50V)</td></tr>
+        </table>
+        <div class="formula-box">
+            Output Voltage: V_out = 1.25 × (1 + R2 / R1) &nbsp;|&nbsp; Current Limit: I_lim = 1.25 / R_s
+        </div>
+        <div class="note-box">
+            <strong>Safety Instructions:</strong> Use a proper aluminum heatsink on the regulator IC/module, include a 5A input fuse, and avoid short-circuiting the output for extended periods.
+        </div>
+    </div>
+
+    <!-- PROJECT #8 -->
+    <div class="container" id="proj8">
+        <span class="badge">Project #8</span>
+        <h1>Digital Logic Probe (TTL / CMOS Tester)</h1>
+        <p>A handheld digital troubleshooting tool that quickly detects HIGH (1), LOW (0), and Pulse signals in digital logic circuits using color-coded LEDs and a buzzer.</p>
+        <h2>Components Required</h2>
+        <ul>
+            <li><strong>74HC14 or CD4049 Inverter / Schmitt Trigger IC:</strong> 1 pc</li>
+            <li><strong>LEDs:</strong> Red (HIGH), Red/Yellow (LOW), Yellow/Orange (PULSE)</li>
+            <li><strong>Resistors:</strong> 100 kΩ (2 pcs), 330 Ω (3 pcs), 10 kΩ (1 pc)</li>
+            <li><strong>5V Buzzer, Metal Probe Tip & Alligator Power Clips (5V / GND)</strong></li>
+        </ul>
+        <h2>Working Principle</h2>
+        <ol>
+            <li><strong>HIGH State (&gt; 2.4V):</strong> Turns ON the HIGH indicator LED and sounds a high-pitch tone.</li>
+            <li><strong>LOW State (&lt; 0.8V):</strong> Turns ON the LOW indicator LED.</li>
+            <li><strong>Pulse / Clock Signal:</strong> A pulse-stretcher stage flashes the PULSE LED even on very fast clock pulses.</li>
+        </ol>
+    </div>
+
+    <!-- PROJECT #9 -->
+    <div class="container" id
