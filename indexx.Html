@@ -1,60 +1,141 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vansh The Coder's Website</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f4f6f8;
-      color: #202124;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
+<!-- IMPORTANCE OF CODING SECTION START -->
+<style>
+    .coding-importance-box {
+        max-width: 850px;
+        margin: 30px auto;
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #333333;
+        line-height: 1.7;
     }
-    .card {
-      background: #ffffff;
-      padding: 30px;
-      border-radius: 16px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-      max-width: 420px;
-      width: 90%;
-      text-align: center;
+    .coding-importance-box h2 {
+        color: #1a73e8;
+        border-bottom: 2px solid #e0e0e0;
+        padding-bottom: 10px;
+        margin-top: 0;
+        font-size: 26px;
     }
-    h1 {
-      color: #1a73e8;
-      margin-bottom: 12px;
-      font-size: 24px;
+    .coding-importance-box h3 {
+        color: #2c3e50;
+        margin-top: 20px;
+        font-size: 19px;
     }
-    p {
-      font-size: 16px;
-      line-height: 1.6;
-      color: #5f6368;
+    .coding-importance-box p {
+        margin-bottom: 14px;
+        font-size: 16px;
     }
-    .btn {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 12px 24px;
-      background-color: #1a73e8;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
+    .trans-btn {
+        display: block;
+        width: 100%;
+        text-align: left;
+        background-color: #e8f0fe;
+        color: #1a73e8;
+        border: 1px solid #d2e3fc;
+        padding: 12px 18px;
+        margin-top: 18px;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
     }
-    .btn:hover {
-      background-color: #1557b0;
+    .trans-btn:hover {
+        background-color: #d2e3fc;
     }
-  </style>
-</head>
-<body>
-  <div class="card">
-    <h1>Welcome to Vansh The Coder's Website</h1>
-    <p>This website is coded and built with my hard work. This is only a testing website. Changes and updates will keep coming to it over time. Thank you.</p>
-    <a href="next.html" class="btn">Go to Next Page</a>
-  </div>
-</body>
-</html>
+    .trans-content {
+        display: none;
+        background-color: #f8fafc;
+        border-left: 4px solid #1a73e8;
+        padding: 18px 20px;
+        margin-top: 8px;
+        border-radius: 0 8px 8px 0;
+    }
+</style>
+
+<div class="coding-importance-box">
+    <h2>The Importance of Coding in the Modern World</h2>
+
+    <p>Coding, also known as computer programming, is the fundamental language of the digital age. Every smartphone application, website, video game, smart home device, and modern vehicle runs on lines of code written by programmers. Learning how to code is no longer just a specialized skill for computer scientists; it has become an essential form of literacy for everyone who wants to understand and shape the future.</p>
+
+    <h3>1. Turning Ideas into Reality</h3>
+    <p>If you have a creative idea for a mobile app, a helpful website, an automated robot, or an electronics project, coding gives you the power to build it from scratch. Instead of just being a consumer who uses technology made by others, coding transforms you into a creator who solves real-world problems with your own hands and mind.</p>
+
+    <h3>2. Developing Strong Problem-Solving and Logical Thinking</h3>
+    <p>Coding teaches you how to break down big, complicated problems into smaller, manageable steps. When you write code and fix errors (debugging), your brain learns patience, structured logic, and analytical thinking. These mental skills help you in mathematics, science, engineering, and everyday decision-making.</p>
+
+    <h3>3. Bridging Hardware and Software (Electronics & Robotics)</h3>
+    <p>In modern electronics, hardware and software work together. Microcontrollers like Arduino, ESP32, and Raspberry Pi need code to read sensors, control motors, display data on screens, and automate tasks. Without coding, electronic circuits are just static components; coding brings them to life and makes them smart.</p>
+
+    <h3>4. Endless Career Opportunities and Financial Independence</h3>
+    <p>From software engineering, artificial intelligence, and cybersecurity to medical technology, space exploration, and banking—every industry relies heavily on programmers. Mastering coding early opens doors to high-paying global jobs, freelancing opportunities, and the ability to start your own tech company from anywhere in the world.</p>
+
+    <h3>5. Understanding How the Digital World Works</h3>
+    <p>We live in a world surrounded by algorithms, artificial intelligence, and the internet. Knowing how code works helps you stay safe online, understand how data is processed, and adapt quickly whenever new technologies emerge. In short, coding is the superpower of the 21st century.</p>
+
+    <!-- TRANSLATION (HINDI) BUTTON & CONTENT -->
+    <button class="trans-btn" onclick="toggleTranslation('hindi-box')">▼ Translation (Hindi)</button>
+    <div id="hindi-box" class="trans-content">
+        <h3>Aaj Ki Duniya Mein Coding Ka Mahatva</h3>
+
+        <p>Coding, jise computer programming bhi kaha jata hai, digital yug ki sabse zaroori bhasha hai. Har smartphone application, website, video game, smart home device, aur modern gaadi programmers dwara likhi gayi code ki lines par chalti hai. Coding seekhna ab sirf computer scientists ke liye ek khaas hunar nahi raha; yeh har us insaan ke liye ek zaroori padhai ban gaya hai jo bhavishya ko samajhna aur banana chahta hai.</p>
+
+        <h3>1. Apne Ideas Ko Haqeeqat Mein Badalna</h3>
+        <p>Jo aap ke paas kisi mobile app, ek upyogi website, ek automatic robot, ya kisi electronics project ka naya idea hai, toh coding aapko use bilkul shuruat se banane ki taqat deti hai. Sirf doosron ki banayi hui technology ka istemal karne wale user banne ke bajay, coding aapko ek creator banati hai jo apne dimaag aur mehnat se asli samasyaon ka hal nikalta hai.</p>
+
+        <h3>2. Problem-Solving Aur Logical Soch Ko Mazboot Banana</h3>
+        <p>Coding aapko badi aur mushkil samasyaon ko chhote-chhote aasaan hisson mein todna sikhata hai. Jab aap code likhte hain aur usmein aane wali galtiyon (debugging) ko theek karte hain, toh aapka dimaag sabr, sahi logic, aur gehri soch seekhta hai. Yeh dimaagi hunar aapko maths, science, engineering, aur rozmarra ke faisle lene mein bhi bahut madad karta hai.</p>
+
+        <h3>3. Hardware Aur Software Ko Jodna (Electronics & Robotics)</h3>
+        <p>Aaj ke modern electronics mein hardware aur software ek saath milkar kaam karte hain. Arduino, ESP32, aur Raspberry Pi jaise microcontrollers ko sensors padhne, motors chalane, screen par data dikhane, aur kaam ko automatic karne ke liye code ki zaroorat hoti hai. Coding ke bina electronic circuits sirf bejaan purze hain; coding hi unmein jaan daalti hai aur unhe smart banati hai.</p>
+
+        <h3>4. Career Ke Anant Mauke Aur Aatmanirbharta</h3>
+        <p>Software engineering, artificial intelligence, aur cybersecurity se lekar medical technology, space science, aur banking tak—har field programmers par nirbhar hai. Jaldi coding seekhne se duniya bhar mein achhi naukriyon, freelancing ke maukoon, aur ghar baithe apni khud ki tech company shuru karne ke darwaze khul jate hain.</p>
+
+        <h3>5. Digital Duniya Kaise Kaam Karti Hai Yeh Samajhna</h3>
+        <p>Hum ek aisi duniya mein rehte hain jo algorithms, AI, aur internet se ghiri hui hai. Code kaise kaam karta hai yeh jaanne se aapko online surakshit rehne, data kaise process hota hai yeh samajhne, aur nayi technology ko jaldi apnane mein madad milti hai. Aasaan shabdon mein kahein toh, coding 21st century ki sabse badi superpower hai.</p>
+    </div>
+
+    <!-- TRANSLATION (GUJARATI) BUTTON & CONTENT -->
+    <button class="trans-btn" onclick="toggleTranslation('gujarati-box')">▼ Translation (Gujarati)</button>
+    <div id="gujarati-box" class="trans-content">
+        <h3>Aajni Duniyaman Coding Nu Mahatva</h3>
+
+        <p>Coding, jene computer programming pan kahevay chhe, te digital yugni sauthi mahatvani bhasha chhe. Darek smartphone application, website, video game, smart home device, ane aadhunik vahano programmers dwara lakheli code ni lines par chale chhe. Coding shikhvu have fakt computer scientists mate j ek khas hunnar nathi rahyu; te darek vyakti mate ek jaruri shikshan bani gayu chhe je bhavishya ne samajhva ane banavva mange chhe.</p>
+
+        <h3>1. Potana Ideas Ne Hakikatman Badalvu</h3>
+        <p>Jo tame koi mobile app, ek upyogi website, ek automatic robot, athva koi electronics project banavvano navo idea vicharyo hoy, to coding tamne tene ekdam sharuatthi banavvani shakti aape chhe. Fakt bijao e banaveli technology no upyog karnar banvane badle, coding tamne ek creator banave chhe je potani buddhithi asli samasyaono ukel lave chhe.</p>
+
+        <h3>2. Problem-Solving Ane Logical Vicharno Vikas</h3>
+        <p>Coding tamne moti ane aghri samasyaone nana ane saral bhagoman vahenchta shikhve chhe. Jyare tame code lakho chho ane temathi bhulo (debugging) sudharo chho, tyare tamaru magaj dhiraj, logic, ane vishleshan karvani shakti shikhe chhe. Aa mansik hunnar tamne ganit, vigyan, engineering, ane rojbharojna nirnayo levaman pan khub madad kare chhe.</p>
+
+        <h3>3. Hardware Ane Software Ne Jodvu (Electronics & Robotics)</h3>
+        <p>Aajna modern electronics man hardware ane software sathe maline kaam kare chhe. Arduino, ESP32, ane Raspberry Pi jeva microcontrollers ne sensors vanchva, motors chalavva, screen par data batavva, ane kaam ne automatic banavva mate code ni jarur pade chhe. Coding vagar electronic circuits fakt sadha purja j chhe; coding j temaman pran pure chhe ane temne smart banave chhe.</p>
+
+        <h3>4. Career Ni Asankhya Tako Ane Aatmanirbharta</h3>
+        <p>Software engineering, artificial intelligence, ane cybersecurity thi laine medical technology, space research, ane banking sudhi—darek kshetra programmers par aadharit chhe. Nani umarthi coding shikhvathi duniya bharman sari nokrio, freelancing ni tako, ane potani tech company sharu karvana darwaja khuli jay chhe.</p>
+
+        <h3>5. Digital Duniya Kevi Rite Kaam Kare Chhe Te Samajhvu</h3>
+        <p>Aapne ek evi duniyaman rahie chhie je algorithms, AI, ane internet thi gherayeli chhe. Code kevi rite kaam kare chhe te janvathi tamne online surakshit rahevaman, data kevi rite process thay chhe te samajhvaman, ane navi technology ne jhadapti apnavvaman madad male chhe. Tunkman kahie to, coding 21mi sadini sauthi moti superpower chhe.</p>
+    </div>
+</div>
+
+<script>
+    function toggleTranslation(boxId) {
+        var box = document.getElementById(boxId);
+        if (box.style.display === "block") {
+            box.style.display = "none";
+        } else {
+            box.style.display = "block";
+        }
+    }
+</script>
+<!-- IMPORTANCE OF CODING SECTION END -->
+<div style="text-align: center; margin: 20px 0;">
+    <a href="page5.html" style="display: inline-block; background-color: #1a73e8; color: white; padding: 12px 24px; text-decoration: none; border-radius: 8px; font-weight: bold; font-family: sans-serif;">
+        Go to Electronics Projects (Page 5) →
+    </a>
+</div>
+
